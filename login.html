@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Login</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+    <h2>Login</h2>
+    <form action="/login" method="POST">
+        <label>Username:</label><br>
+        <input type="text" name="username" required><br>
+        <label>Password:</label><br>
+        <input type="password" name="password" required pattern="\d{6}"><br>
+        <input type="submit" value="Login"><br>
+    </form>
+    <a href="/signup">New User? Sign Up</a><br>
+    <a href="/forgot">Forgot Password?</a>
+</body>
+</html>
